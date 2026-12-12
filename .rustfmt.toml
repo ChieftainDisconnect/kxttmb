@@ -1,0 +1,5 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+binop_separator = "Back"
+fn_args_layout = "Compressed"
+newline_style = "Unix"
+reorder_imports = false

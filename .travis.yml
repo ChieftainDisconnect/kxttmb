@@ -1,0 +1,17 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+language: rust
+sudo: false
+dist: trusty
+matrix:
+    fast_finish: true
+    include:
+        - rust: stable
+before_script:
+    - rustup component add clippy
+script:
+    - cargo clippy -- -D warnings
+cache:
+    apt: true
+    directories:
+        - target/debug/deps
+        - target/debug/build

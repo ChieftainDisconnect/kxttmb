@@ -32,7 +32,7 @@ tungstenite = { version = "0.21.0", features = ["native-tls"] }
 url = "2.5.0"
 clap = "4.5.2"
 uuid = { version = "1.18.0", features = ["v4"] }
-rsa = { version = "0.9", features = ["sha2"] }
+rsa = { version = "0.10", features = ["sha2"] }
 ed25519-dalek = { version = "2", features = ["pkcs8"] }
 base64 = "0.22"
 
